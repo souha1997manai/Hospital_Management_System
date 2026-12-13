@@ -81,3 +81,11 @@ Plaintext
 6. Exit
 ----------------------------------------
 Please Enter Your Choice:
+
+
+
+Personal Takeaway:
+
+Building this project was an outstanding opportunity to strengthen both my practical and theoretical skills in C++ development,
+Object-Oriented Programming OOP, and problem-solving. Applying these concepts to a real-world Healthcare Management scenario
+made the learning process much funnier, more engaging and rewarding. 
