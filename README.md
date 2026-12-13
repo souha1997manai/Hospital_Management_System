@@ -81,13 +81,3 @@ Plaintext
 6. Exit
 ----------------------------------------
 Please Enter Your Choice:
-
----
-
-## 📸 Screenshots
-<img width="657" height="437" alt="Capture d’écran 2026-12-13 232048" src="https://github.com/user-attachments/assets/51eca0cf-f0de-4302-b8f1-24d313f4b30b" />
-Main interface
-
-
-<img width="511" height="582" alt="Capture d’écran 2026-12-13 232453" src="https://github.com/user-attachments/assets/f3d19c61-3022-46b5-8928-81484e4735eb" />
-Booking an appointment for a patient with Dr.Anis 
