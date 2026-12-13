@@ -2,7 +2,8 @@
 A C++ lightweight and cross-platform desktop application for managing a hospital operations, built with Object-Oriented Programming OPP and file handling (fstream). Supports doctor directories, patient appointment booking, and staff and patient record management.
 In a real-world hospital environment, this Hospital Management System is designed to be used by the staff:
 
-     -Hospital Receptionists : Register incoming patients, check available doctor schedules, and book appointments under specific doctors.
+     -Hospital Receptionists : Register incoming patients, check available doctor schedules, and book appointments under 
+      specific doctors.
    
      -Hospital Administrators / HR Managers: Add new staff profiles and review employee directories .
 
